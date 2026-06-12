@@ -1,0 +1,221 @@
+/* Configurações Globais e Paleta de Cores Rurais */
+:root {
+    --cor-ouro: #d4a373;
+    --cor-mel: #e9c46a;
+    --cor-mel-escura: #f4a261;
+    --cor-terra: #4a3728;
+    --cor-fundo: #fefae0;
+    --cor-texto: #283618;
+    --fonte-titulo: 'Marcellus', serif;
+    --fonte-corpo: 'Montserrat', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: var(--fonte-corpo);
+    line-height: 1.6;
+}
+
+/* Barra de Ajuda / Notificação Superior */
+.ajuda-barra {
+    background-color: var(--cor-terra);
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    font-size: 0.9rem;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+/* Cabeçalho e Menu */
+header {
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo h2 {
+    font-family: var(--fonte-titulo);
+    color: var(--cor-terra);
+    font-size: 1.8rem;
+}
+
+.logo p {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--cor-ouro);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--cor-terra);
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--cor-mel-escura);
+}
+
+.btn-ajuda {
+    background-color: var(--cor-ouro);
+    color: white !important;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+.btn-ajuda:hover {
+    background-color: var(--cor-terra) !important;
+}
+
+/* Banner Principal (Hero) */
+.hero {
+    background: linear-gradient(rgba(74, 55, 40, 0.6), rgba(74, 55, 40, 0.4)), 
+                url('https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    padding: 0 20px;
+}
+
+.hero-conteudo h1 {
+    font-family: var(--fonte-titulo);
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+.hero-conteudo p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    font-weight: 300;
+}
+
+.btn-principal {
+    display: inline-block;
+    text-decoration: none;
+    background-color: var(--cor-mel);
+    color: var(--cor-terra);
+    padding: 12px 30px;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.btn-principal:hover {
+    background-color: #fff;
+    transform: translateY(-3px);
+}
+
+/* Seção de Recursos/Cards */
+.recursos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: -50px auto 60px auto;
+    padding: 0 20px;
+    z-index: 10;
+    position: relative;
+}
+
+.card-recurso {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    text-align: center;
+    flex: 1;
+    border-top: 5px solid var(--cor-mel);
+}
+
+.card-recurso h3 {
+    font-family: var(--fonte-titulo);
+    color: var(--cor-terra);
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+.card-recurso p {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+/* Galeria de Fotos e Demonstrações */
+.galeria {
+    max-width: 1200px;
+    margin: 0 auto 80px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.galeria h2 {
+    font-family: var(--fonte-titulo);
+    font-size: 2.5rem;
+    color: var(--cor-terra);
+}
+
+.subtitulo {
+    color: var(--cor-ouro);
+    margin-bottom: 40px;
+    font-weight: 600;
+}
+
+.grade-imagens {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.item-galeria {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.item-galeria img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.item-galeria:hover img {
+    transform: scale(1.05);
+}
+
+.legenda {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8
